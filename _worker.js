@@ -8,12 +8,15 @@ export default {
       return response;
     }
 
+    const remove = {
+      element(element) {
+        element.remove();
+      }
+    };
+
     return new HTMLRewriter()
-      .on('img[src*="mart-category-"]', {
-        element(element) {
-          element.remove();
-        }
-      })
+      .on("figure.category-editorial-photo", remove)
+      .on('img[src*="mart-category-"]', remove)
       .transform(response);
   }
 };
