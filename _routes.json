@@ -1,5 +1,36 @@
 {
   "version": 1,
-  "include": ["/feature-*", "/guide-*"],
-  "exclude": []
+  "include": [
+    "/*"
+  ],
+  "exclude": [
+    "/",
+    "/index",
+    "/index.html",
+    "/*.jpg",
+    "/*.jpeg",
+    "/*.png",
+    "/*.webp",
+    "/*.avif",
+    "/*.gif",
+    "/*.svg",
+    "/*.ico",
+    "/*.css",
+    "/*.js",
+    "/*.mjs",
+    "/*.json",
+    "/*.xml",
+    "/*.txt",
+    "/*.woff",
+    "/*.woff2",
+    "/*.ttf",
+    "/*.otf",
+    "/*.mp4",
+    "/*.webm",
+    "/*.mp3",
+    "/*.pdf",
+    "/*.zip",
+    "/*.map",
+    "/*.wasm"
+  ]
 }
