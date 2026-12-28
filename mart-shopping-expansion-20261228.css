@@ -28,3 +28,10 @@ html body .km-exp-home-card h3{font:800 clamp(15px,3.8vw,18px)/1.4 system-ui,san
 html body .km-exp-home-card .km-exp-guide{margin-top:auto!important}
 html body .km-exp-home-card .km-exp-buttons a{min-height:42px!important;font-size:12px!important;}
 @media(max-width:700px){html body .km-exp-options{grid-template-columns:minmax(0,1fr)}html body .km-exp-home-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}html body .km-exp-option .km-exp-buttons{grid-template-columns:repeat(2,minmax(0,1fr))}html body .km-exp-home-card .km-exp-home-body{padding:8px!important}html body a.km-exp-guide{font-size:13px!important}}
+
+/* Affiliate-first shopping navigation. Normal Rakuten search links remain secondary; affiliate destinations are untouched. */
+html body .km-exp-home-card[hidden],html body .km-exp-more[hidden]{display:none!important}
+html body .km-exp-more{display:block!important;width:100%;padding:13px 12px!important;margin:16px 0 0!important;background:#00645c!important;color:#fff!important;border:1px solid #004b45!important;border-radius:10px!important;font-size:15px!important;font-weight:800!important;min-height:48px;cursor:pointer}
+html body .km-exp-option .km-amazon-only{grid-template-columns:minmax(0,1fr)!important}
+html body .km-exp-buttons a.km-exp-amazon,html body .km-product-picks .km-buy[href*="amazon.co.jp"]{background:#ffbf42!important;border:1px solid #c88700!important;color:#251b07!important;font-weight:800!important;min-height:48px!important}
+html body a[href^="https://search.rakuten.co.jp/search/mall/"]:not([href*="?"]){background:transparent!important;border:1px solid #d4ded8!important;color:#485b54!important;font-size:13px!important;text-decoration:underline!important;font-weight:500!important;box-shadow:none!important;min-height:42px!important}
