@@ -8,6 +8,8 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', '${MEASUREMENT_ID}');
 </script>`;
+const VISUAL_TAG = '<link rel="stylesheet" href="/mart-visual-20261228.css?v=1">';
+const DIRECTORY_VISUAL_TAG = '<script defer src="/mart-directory-visual-20261228.js?v=1"></script>';
 const ANALYTICS_NOTICE = `<aside id="kurashi-analytics-notice" aria-label="アクセス解析について" style="max-width:1000px;margin:16px auto;padding:12px 18px;font:13px/1.7 system-ui,sans-serif;color:inherit;">
   当サイトは利用状況の把握と改善のためGoogle Analyticsを使用します。Cookie等を利用して閲覧状況やリンクのクリックなどの情報がGoogleに送信される場合があります。
   <a href="https://policies.google.com/technologies/partner-sites?hl=ja">Googleによるデータ利用について</a>・
@@ -54,6 +56,8 @@ export default {
         element(element) {
           element.onEndTag(endTag => {
             if (!hasGoogleTag) endTag.before(ANALYTICS_TAG, { html: true });
+            endTag.before(VISUAL_TAG, { html: true });
+            if (/^\/category-directory(?:\.html)?\/?$/.test(path)) endTag.before(DIRECTORY_VISUAL_TAG, { html: true });
           });
         }
       })
@@ -62,19 +66,18 @@ export default {
       })
       .on("body", {
         element(element) {
+          if (/^\/(feature-|guide-)/.test(path)) {
+            const classes = element.getAttribute("class") || "";
+            element.setAttribute("class", (classes + " kv-article").trim());
+          }
           element.onEndTag(endTag => {
             if (!hasNotice) endTag.before(ANALYTICS_NOTICE, { html: true });
           });
         }
       });
 
-    // Preserve the previous Worker behavior exactly for article image adjustments.
-    if (/^\/(feature-|guide-)/.test(path)) {
-      const remove = { element(element) { element.remove(); } };
-      rewriter = rewriter
-        .on("figure.category-editorial-photo", remove)
-        .on('img[src*="mart-category-"]', remove);
-    }
+    // Only generic category photos are hidden on article pages by the stylesheet.
+    // Topic-specific photos already on a guide remain visible, including captions.
     return rewriter.transform(response);
   }
 };

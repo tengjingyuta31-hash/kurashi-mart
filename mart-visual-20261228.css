@@ -1,0 +1,113 @@
+/* Kurashi Mart – visual shopping refresh, 2026-12-28 */
+:root{--kv-ink:#182e35;--kv-teal:#00645c;--kv-teal-dark:#004b45;--kv-coral:#b8422a;--kv-paper:#fffaf3;--kv-line:#dfd4c5;--kv-shadow:0 7px 22px #263b3616}
+html{scroll-padding-top:14px}
+html body{background:#f8f4ed!important;background-image:none!important;color:var(--kv-ink)!important}
+html body>header{background:linear-gradient(120deg,#073e40,#087b68)!important;border-bottom:4px solid #f1b75c!important;color:white!important;box-shadow:0 5px 18px #153b3b25!important;padding:24px 18px!important}
+html body>header h1{color:white!important;font-family:system-ui,sans-serif!important;text-shadow:none!important;letter-spacing:.02em!important;line-height:1.35!important}
+html body>header a,html body>header p,html body>header small,html body>header .editorial-mark,html body>header .mart-edition{color:#fff9ec!important}
+html body a:focus-visible,html body button:focus-visible,html body input:focus-visible{outline:3px solid #007fbd!important;outline-offset:4px!important}
+html body main a:not([class]):not([href*="amazon.co.jp/"]):not([href*="rakuten.co.jp/"]):not([href*="amzn.to/"]){text-underline-offset:3px}
+html body img{max-width:100%}
+html body a[href]:is([href*="amazon.co.jp/s?"],[href*="amazon.co.jp/dp/"],[href*="amazon.co.jp/gp/product/"],[href*="amzn.to/"]):not(:has(img)),
+html body a[href]:is([href*="hb.afl.rakuten.co.jp/"],[href*="search.rakuten.co.jp/search/mall/"],[href*="item.rakuten.co.jp/"]):not(:has(img)){
+  display:block!important;box-sizing:border-box;min-height:48px;padding:13px 12px!important;margin:10px auto!important;
+  width:100%;max-width:100%;border-radius:12px!important;text-align:center!important;font-size:clamp(14px,3.8vw,17px)!important;font-weight:800!important;
+  line-height:1.5!important;text-decoration:none!important;overflow-wrap:anywhere;box-shadow:0 3px 0 #0003!important;transition:box-shadow .15s,transform .15s;
+}
+html body a[href]:is([href*="amazon.co.jp/s?"],[href*="amazon.co.jp/dp/"],[href*="amazon.co.jp/gp/product/"],[href*="amzn.to/"]):not(:has(img)){
+  background:#ffbf42!important;color:#251b07!important;border:1px solid #d78a00!important;
+}
+html body a[href]:is([href*="hb.afl.rakuten.co.jp/"],[href*="search.rakuten.co.jp/search/mall/"],[href*="item.rakuten.co.jp/"]):not(:has(img)){
+  background:#a90f3a!important;color:white!important;border:1px solid #820c2d!important;
+}
+html body .km-product-picks{padding:clamp(14px,3vw,24px)!important;border:2px solid #c4ddd6!important;background:#edf8f4!important;border-radius:18px!important}
+html body .km-product-picks .km-pick{border:1px solid #cfddd8!important;border-radius:14px!important;background:white!important;box-shadow:0 3px 10px #0a47380c}
+html body .km-product-picks .km-purpose{color:#005c53!important;font-weight:800}
+html body .km-product-picks .km-pick .km-buy{margin-top:auto!important;margin-bottom:7px!important}
+html body .km-product-picks .km-source a{color:#005c53!important}
+html body .km-product-picks h2{color:#06483f!important}
+html body a.affiliate:not([href*="amazon.co.jp/"]):not([href*="rakuten.co.jp/"]):not([href*="amzn.to/"]),
+html body a.product-link,html body a.kv-button{background:var(--kv-teal)!important;color:white!important;border:1px solid var(--kv-teal-dark)!important;border-radius:10px!important;
+  display:inline-flex!important;min-height:44px;align-items:center;justify-content:center;padding:11px 16px!important;font-weight:800!important;text-decoration:none!important;box-shadow:0 3px 0 #003f3426!important;overflow-wrap:anywhere}
+html body .km-article-photo{margin:16px auto 26px!important}
+html body figure.mart-photo,html body figure.category-editorial-photo:has(img[src*="mart-topic-"]){max-width:660px!important;margin:18px auto 24px!important;padding:0!important;text-align:center}
+html body figure.mart-photo img,html body figure.category-editorial-photo img[src*="mart-topic-"],html body main>img[src*="mart-topic-"],html body article>img[src*="mart-topic-"]{width:100%!important;max-width:660px!important;height:auto!important;max-height:none!important;object-fit:contain!important;border-radius:15px!important;box-shadow:var(--kv-shadow)!important;display:block;margin:0 auto!important}
+html body figure.mart-photo figcaption,html body figure.category-editorial-photo figcaption{font-size:12px!important;line-height:1.55;color:#53635c!important;margin:8px auto!important}
+html body.kv-article figure.category-editorial-photo:has(img[src*="mart-category-"]),
+html body.kv-article img[src*="mart-category-"]{display:none!important}
+html body .food-card{border:1px solid var(--kv-line)!important;border-radius:16px!important;overflow:hidden;box-shadow:var(--kv-shadow)!important;background:white!important}
+html body .food-card img{width:100%!important;aspect-ratio:4/3!important;object-fit:cover!important;display:block}
+html body .food-card .card-body{padding:16px!important}
+html body .food-card h3{color:#143c3a!important}
+html body .food-card .shop{margin:9px 0!important}
+html body .disclosure,html body .adnote,html body .km-notice{line-height:1.6!important}
+
+/* First screen: branding, a functional search form and photographic navigation */
+html body.kv-home>header{padding:16px 12px!important}
+html body.kv-home>header h1{font-size:clamp(29px,6vw,44px)!important;margin:3px 0!important}
+html body.kv-home>header .editorial-mark{display:none}
+html body.kv-home>header .brand small{font-size:12px!important}
+html body.kv-home .grand-nav{display:flex!important;flex-wrap:wrap;justify-content:center;gap:6px!important;max-width:1100px;padding:8px 10px!important;margin:0 auto 8px!important;background:transparent!important}
+html body.kv-home .grand-nav a{background:white!important;color:var(--kv-teal-dark)!important;border:1px solid #b9d4cd!important;border-radius:8px!important;padding:9px 12px!important;font-size:13px!important;min-height:40px;text-decoration:none}
+html body.kv-home .grand-nav a:first-child{background:var(--kv-teal)!important;color:white!important}
+html body .kv-fast-search{box-sizing:border-box;max-width:1080px;margin:12px auto;padding:0 14px}
+html body .kv-fast-search form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px;padding:7px;background:white;border:2px solid #117c70;border-radius:14px;box-shadow:var(--kv-shadow)}
+html body .kv-fast-search input{min-width:0;width:100%;margin:0!important;padding:10px 12px!important;border:0!important;border-radius:8px!important;font:inherit;box-shadow:none!important}
+html body .kv-fast-search button{background:var(--kv-teal)!important;color:white!important;border:0!important;border-radius:9px!important;min-height:46px;padding:0 18px!important;font-weight:800;font-size:15px}
+html body.kv-home .mart-impact{margin:12px auto!important;max-width:1080px!important;width:calc(100% - 28px);min-height:315px!important;border:0!important;border-radius:20px!important;box-shadow:var(--kv-shadow)!important;background-image:linear-gradient(90deg,#072e2cec 4%,#083a34a8 50%,#083a3420),url('mart-winter.jpg')!important;background-position:center!important;background-size:cover!important}
+html body.kv-home .mart-impact-copy{padding:28px!important;max-width:650px}
+html body.kv-home .mart-impact-copy>span{display:none}
+html body.kv-home .mart-impact h2{font-family:system-ui,sans-serif!important;font-size:clamp(30px,6vw,52px)!important;color:white!important;line-height:1.25!important;text-shadow:0 2px 12px #05262490!important;margin:6px 0 12px}
+html body.kv-home .mart-impact p{font-size:15px!important;line-height:1.6!important;color:#fff!important}
+html body.kv-home .mart-impact-copy>a:first-of-type{display:inline-flex!important;align-items:center;min-height:48px;background:#ffcf70!important;color:#292016!important;border:0!important;border-radius:10px!important;padding:12px 16px!important}
+html body.kv-home .mart-impact-copy>a.mart-secondary{background:white!important;color:#075349!important;border-radius:10px!important}
+html body.kv-home .grand-section{box-sizing:border-box;width:calc(100% - 28px);max-width:1080px!important;margin:16px auto!important;padding:16px!important;background:white!important;border:1px solid var(--kv-line)!important;border-radius:17px!important;box-shadow:var(--kv-shadow)!important}
+html body.kv-home .grand-section h2{font:800 clamp(20px,4.5vw,28px)/1.35 system-ui,sans-serif!important;background:none!important;color:#153b38!important;border:0!important;border-left:5px solid #e89837!important;border-radius:0!important;padding:0 0 0 11px!important;margin:0 0 15px!important}
+html body.kv-home .grand-depts,html body.kv-home .grand-picks{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:12px!important}
+html body.kv-home .grand-picks{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+html body.kv-home .grand-depts>a,html body.kv-home .grand-picks>a,html body.kv-home .mart-showcase-grid>a{display:flex!important;flex-direction:column;align-items:stretch;min-width:0;padding:0!important;background:white!important;border:1px solid #d4e1d9!important;border-radius:14px!important;box-shadow:0 4px 10px #164b3912!important;text-decoration:none!important;overflow:hidden!important;color:#143d3b!important}
+html body.kv-home .grand-depts img,html body.kv-home .grand-picks img,html body.kv-home .mart-showcase-grid img{display:block;width:100%!important;height:auto!important;aspect-ratio:4/3!important;max-height:none!important;object-fit:cover!important;filter:none!important;border-radius:0!important}
+html body.kv-home .grand-depts strong,html body.kv-home .grand-picks strong,html body.kv-home .mart-showcase-grid strong{position:static!important;padding:10px 10px 3px!important;background:none!important;color:#143d3b!important;font-size:clamp(15px,3.5vw,18px)!important;line-height:1.45!important;text-shadow:none!important;text-align:left}
+html body.kv-home .grand-depts span,html body.kv-home .grand-picks span,html body.kv-home .mart-showcase-grid span{position:static!important;display:block!important;margin:5px 8px 9px!important;padding:7px 6px!important;background:#e4f3ec!important;color:#00594e!important;border:0!important;border-radius:7px!important;font-size:13px!important;font-weight:800!important;text-align:center;text-shadow:none!important;margin-top:auto!important}
+html body.kv-home .mart-showcase{max-width:1080px;margin:22px auto!important;padding:0 14px!important}
+html body.kv-home .mart-showcase-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+html body.kv-home #food-discovery>p>a.mart-secondary{display:block!important;padding:10px 12px!important;background:#eaf5ef!important;color:#00594e!important;border-radius:8px!important;text-decoration:underline!important;font-weight:700}
+html body.kv-home footer{background:#073e40!important;color:white!important}
+html body.kv-home .kv-home-disclosure{max-width:1080px;box-sizing:border-box;padding:0 16px;font-size:12px;line-height:1.5;color:#505d55;margin:10px auto}
+html body .kv-photo-note{font-size:12px;color:#53635c;line-height:1.5;margin:10px 0 0}
+
+/* Directory: photographic thumbnails match the already linked guide. */
+html body .tabs a[data-filter]{display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:5px!important;padding:0 0 9px!important;overflow:hidden;border:1px solid #ccded5!important;border-radius:12px!important;text-indent:6px;min-height:44px}
+html body .tabs a[data-filter]::before{content:"";grid-column:1/-1;display:block;height:76px;background:var(--kv-cat-photo,url('mart-winter.jpg')) center/cover no-repeat}
+html body .tabs a[data-filter="car"]{--kv-cat-photo:url('mart-category-0.jpg')}
+html body .tabs a[data-filter="diy"]{--kv-cat-photo:url('mart-topic-drill.jpg')}
+html body .tabs a[data-filter="electronics"]{--kv-cat-photo:url('mart-topic-air-fryer.jpg')}
+html body .tabs a[data-filter="beauty"]{--kv-cat-photo:url('mart-category-2.jpg')}
+html body .tabs a[data-filter="pet"]{--kv-cat-photo:url('mart-category-3.jpg')}
+html body .tabs a[data-filter="living"]{--kv-cat-photo:url('mart-category-4.jpg')}
+html body .tabs a[data-filter="hobby"]{--kv-cat-photo:url('mart-topic-gaming.jpg')}
+html body .tabs a[data-filter="fashion"]{--kv-cat-photo:url('mart-topic-backpack.jpg')}
+html body .tabs a[data-filter="food"]{--kv-cat-photo:url('mart-topic-coffee.jpg')}
+html body .tabs a[data-filter] span{padding-right:7px;text-indent:0}
+html body .tabs a[data-filter][aria-current=true]{background:#00645c!important;color:white!important;border-color:#00645c!important;box-shadow:0 0 0 2px #00645c}
+html body .tabs a[data-filter][aria-current=true] span{color:white!important}
+html body .result{border:1px solid #d7e4da!important;border-radius:14px!important;box-shadow:0 3px 11px #14483a0c!important;overflow:hidden}
+html body .result h2 a{color:#005c53!important;text-decoration:underline;text-underline-offset:3px}
+html body .result .kv-directory-photo{display:block!important;margin:0 0 10px;border-radius:10px;overflow:hidden;background:#eee;aspect-ratio:16/9}
+html body .result .kv-directory-photo img{display:block;width:100%;height:100%;object-fit:cover;}
+html body .result .product-link{width:100%;box-sizing:border-box;margin-top:10px!important}
+html body #directory-more{background:var(--kv-teal)!important;border-radius:12px!important}
+@media(max-width:650px){
+ html body.kv-home .grand-nav{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}
+ html body.kv-home .grand-nav a{flex:0 0 auto}
+ html body.kv-home .mart-impact{min-height:240px!important;background-position:62% center!important}
+ html body.kv-home .mart-impact-copy{padding:20px!important}
+ html body.kv-home .mart-impact-copy>a{font-size:13px!important}
+ html body.kv-home .grand-section{padding:12px!important}
+ html body.kv-home .grand-depts,html body.kv-home .grand-picks,html body.kv-home .mart-showcase-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}
+ html body.kv-home .grand-depts strong,html body.kv-home .grand-picks strong{padding:8px 7px 2px!important}
+ html body.kv-home .grand-depts span,html body.kv-home .grand-picks span{font-size:12px!important;padding:6px 3px!important;margin:5px 6px 7px!important;margin-top:auto!important}
+ html body .tabs a[data-filter]::before{height:64px}
+ html body .km-product-picks .km-picks-grid{grid-template-columns:minmax(0,1fr)!important}
+}
+@media(prefers-reduced-motion:reduce){html body a{transition:none!important}}
