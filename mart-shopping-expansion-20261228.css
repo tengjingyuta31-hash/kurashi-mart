@@ -1,0 +1,30 @@
+/* additional category illustrations and distinct purchase search paths */
+html body .km-more-figure{margin:18px auto 22px!important;max-width:520px!important;text-align:center!important}
+html body .km-more-image{display:block;box-sizing:border-box;width:100%!important;aspect-ratio:1!important;height:auto!important;object-fit:cover!important;background-color:#e9efe9;border-radius:12px!important;overflow:hidden;box-shadow:0 4px 14px #193d3414}
+html body .km-more-image.km-sprite{background-image:url('/mart-new-photos-20261228.webp');background-repeat:no-repeat;background-size:300% 300%;background-position:var(--km-photo-x) var(--km-photo-y)}
+html body .km-more-image:not(.km-sprite){object-fit:contain!important}
+html body .km-more-figure figcaption,html body .km-exp-note{font-size:12px!important;line-height:1.6!important;color:#52615c!important;margin:8px 0 0!important}
+html body .km-exp-directory-photo{display:block;border-radius:10px;overflow:hidden;margin:0 0 10px;text-decoration:none!important;max-width:100%;width:100%;max-height:none}
+html body .km-exp-directory-photo .km-more-image{box-shadow:none!important;display:block;aspect-ratio:1!important;max-height:none!important}
+html body .km-exp-jump{margin:12px 0!important}
+html body .km-exp-jump a,html body a.km-exp-guide{display:flex!important;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:44px;padding:10px 12px!important;border-radius:10px!important;background:#00645c!important;color:white!important;text-decoration:none!important;font-size:15px!important;font-weight:800!important;text-align:center!important;border:1px solid #004b45!important;line-height:1.4!important}
+html body .km-exp-picks{background:#eff8f3!important;border:2px solid #b7d9ca!important;padding:clamp(14px,3vw,22px)!important;margin:22px 0!important;border-radius:18px!important;scroll-margin-top:12px!important;box-sizing:border-box}
+html body .km-exp-picks h2{font-size:clamp(20px,4.5vw,26px)!important;line-height:1.4!important;color:#073f37!important;background:none!important;border:0!important;margin:0 0 8px!important}
+html body .km-exp-picks>p{margin:8px 0 14px!important}
+html body .km-exp-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+html body .km-exp-option{display:flex;flex-direction:column;min-width:0;background:white!important;color:#183c34!important;border:1px solid #caddd3!important;border-radius:13px!important;padding:13px!important;box-sizing:border-box;}
+html body .km-exp-option h3{font-size:17px!important;line-height:1.4!important;color:#164b43!important;margin:0 0 6px!important;background:none!important;border:0!important;padding:0!important;text-wrap:balance}
+html body .km-exp-option p{font-size:13px!important;margin:0 0 9px!important;color:#52615c!important;overflow-wrap:anywhere}
+html body .km-exp-buttons{display:grid;gap:8px;margin-top:auto}
+html body .km-exp-buttons a{margin:0!important;min-height:46px!important;padding:9px 6px!important;font-size:14px!important;line-height:1.4!important;border-radius:9px!important;box-shadow:none!important;max-width:100%!important;overflow-wrap:anywhere}
+html body .km-exp-buttons a.km-exp-amazon{background:#ffbf42!important;color:#251b07!important;border:1px solid #c88700!important;font-weight:800!important}
+html body .km-exp-buttons a.km-exp-rakuten{background:#a90f3a!important;color:white!important;border:1px solid #820c2d!important;font-weight:800!important}
+html body .km-exp-home-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px!important}
+html body .km-exp-home-card{display:flex!important;flex-direction:column!important;min-width:0;overflow:hidden;background:#fff!important;border:1px solid #d0e0d6!important;box-shadow:0 3px 12px #164b3910!important;border-radius:14px!important;padding:0!important;margin:0!important}
+html body .km-exp-home-card>a:first-child{display:block!important;overflow:hidden;border-radius:12px 12px 0 0!important}
+html body .km-exp-home-card .km-more-image{border-radius:0!important;box-shadow:none!important}
+html body .km-exp-home-card .km-exp-home-body{display:flex;flex-direction:column;gap:8px;flex:1;padding:10px!important}
+html body .km-exp-home-card h3{font:800 clamp(15px,3.8vw,18px)/1.4 system-ui,sans-serif!important;color:#173c36!important;background:none!important;border:0!important;padding:0!important;margin:0!important;overflow-wrap:anywhere}
+html body .km-exp-home-card .km-exp-guide{margin-top:auto!important}
+html body .km-exp-home-card .km-exp-buttons a{min-height:42px!important;font-size:12px!important;}
+@media(max-width:700px){html body .km-exp-options{grid-template-columns:minmax(0,1fr)}html body .km-exp-home-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}html body .km-exp-option .km-exp-buttons{grid-template-columns:repeat(2,minmax(0,1fr))}html body .km-exp-home-card .km-exp-home-body{padding:8px!important}html body a.km-exp-guide{font-size:13px!important}}
