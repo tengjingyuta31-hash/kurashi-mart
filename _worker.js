@@ -59,7 +59,7 @@ export default {
             endTag.before(VISUAL_TAG, { html: true });
             if (/^\/category-directory(?:\.html)?\/?$/.test(path)) endTag.before(DIRECTORY_VISUAL_TAG, { html: true });
             if (/^\/(?:guide-|feature-)/.test(path) || /^\/category-directory(?:\.html)?\/?$/.test(path)) {
-              endTag.before('<link rel="stylesheet" href="/mart-shopping-expansion-20261228.css?v=1"><script defer src="/mart-shopping-expansion-20261228.js?v=2"></script>', { html: true });
+              endTag.before('<link rel="stylesheet" href="/mart-shopping-expansion-20261228.css?v=1"><script defer src="/mart-shopping-expansion-20261228.js?v=3"></script>', { html: true });
             }
           });
         }
